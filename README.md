@@ -30,6 +30,8 @@ You can modify it in `.github/workflows/run.yml`
 # Content
 [README](data/README.md)
 
+[2026-12-06](data/2026-12-06.md)
+
 [2026-12-05](data/2026-12-05.md)
 
 [2026-12-04](data/2026-12-04.md)
